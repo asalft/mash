@@ -20,7 +20,7 @@ from telethon.errors import FloodWaitError
 # ====== إعدادات الاتصال ======
 API_ID = int(os.environ.get("API_ID", "27227913"))  # ضع API_ID هنا أو كمتغير بيئة
 API_HASH = os.environ.get("API_HASH", "ba805b182eca99224403dbcd5d4f50aa")  # ضع API_HASH هنا
-STRING_SESSION = os.environ.get("STRING_SESSION", "1ApWapzMBu3MWl4rrTTYtTJMZbVXBb9mFtkC89jkz_l2EIIU-OTXgDI8O-JYDbMK0r7n5RviHmFdSmGyZ-k5qEMiAoQ1grOdMdvqsooSweNvOgznuYt9Fa_8BTKL693FDxv0V2QW8k-6H4KvnB0F2YBonJWLMLkDuUg6I2fW0oGquL4B4DkyC6_tHyUnuHZaW_v-DbrZUmnFRiJ5KtYpwlXf_mYaVAELK4wSpdo3JgpGNAwc8gGEkhOIZrjXQctvvJQwoCHXUh4iy2D5-BiYhx8HBisnuR-V0QLoqEKiqRDPBZHLz27_I2Eb-2eqHROo9YzRkZ49i1AgjQSPmefqNmOcMh7rZUzI=")  # ضع StringSession هنا
+STRING_SESSION = os.environ.get("STRING_SESSION", "1ApWapzMBuwpLOktjVXeqcVnxd1IrXe4mBliRwCEke1M2DhlOKyU4eOrjYqtgQwtu0zU0Vttbq_ovfitqPUcPy225wXdykxl0ZClaV6bT6tPh7XBtUjmFo2w2TZCpS6QncjEN3aoFlOXMr7k9lXx146E90teMCjvQOUnKUCZs3ESX0GtwUncGF8fntXbtqRaLeE0rrHnvm0iqa911TwKtvOKKjajTSdxb9fH8ECX-F4ZJm3Zw8tEZ2XfElpPCU5xSxgHojFWGusGsjd55ZNXcwstVr5TNeatUFyR38ctynUqPJTEjRKJ0efJ-ZdOyWFALbECUYokjgfB_O9jH3pdmBvDEuskprEs=")  # ضع StringSession هنا
 DB_PATH = os.environ.get("DB_PATH", "users.db")
 WELCOME_TEXT = os.environ.get(
     "WELCOME_TEXT",
